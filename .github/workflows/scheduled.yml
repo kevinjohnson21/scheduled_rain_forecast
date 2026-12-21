@@ -39,8 +39,9 @@ jobs:
 
       - name: Run script
         env:
-          # Your secrets are available as environment variables
-          # Add more secrets in Settings > Secrets > Actions
-          MY_EMAIL: ${{ secrets.MY_EMAIL }}
-          MY_PASSWORD: ${{ secrets.MY_PASSWORD }}
+          OWM_API_KEY: ${{ secrets.OWM_API_KEY }}
+          MY_LAT: ${{ secrets.MY_LAT }}
+          MY_LONG: ${{ secrets.MY_LONG }}
+          MY_EMAIL_ADDRESS: ${{ secrets.MY_EMAIL_ADDRESS }}
+          EMAIL_APP_PW: ${{ secrets.EMAIL_APP_PW }}
         run: python main.py
