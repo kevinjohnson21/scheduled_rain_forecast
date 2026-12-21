@@ -13,7 +13,7 @@ def send_email(to_addrs):
         connection.starttls()
         connection.login(my_email, password)
         connection.sendmail(
-            from_addr='my_email',
+            from_addr=my_email,
             to_addrs=f'{to_addrs}',
             msg='Subject: Rain Alert!\n\n'
                 'Bring your umbrella')
